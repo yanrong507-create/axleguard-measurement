@@ -1,0 +1,24 @@
+{
+ "rule": "R5 capacity-constrained, 5% false-alarm budget (tau = 0.5129)",
+ "resamples": 1000,
+ "seed": 11,
+ "test_n": 7910,
+ "test_neg": 3978,
+ "point": {
+  "fn": 606,
+  "fp": 177,
+  "recall": 0.8459,
+  "cost": 614850.0
+ },
+ "ci95": {
+  "fn": [
+   555.0,
+   652.0
+  ],
+  "cost": [
+   563995.0,
+   661302.5
+  ]
+ },
+ "note": "Percentile interval over test-set resamples with replacement; complements boot.json, which covers the four other operating rules."
+}
